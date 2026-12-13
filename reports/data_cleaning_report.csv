@@ -1,0 +1,11 @@
+Metric,Value
+Total Records After Cleaning,140256
+Total Consumers,370
+Missing Values Before Cleaning,0
+Missing Values After Cleaning,0
+Negative Readings Before Cleaning,0
+Negative Readings Handled,0
+Zero Readings Preserved,10457342
+Duplicate Timestamps Before Cleaning,0
+Duplicate Timestamps After Cleaning,0
+Aggregate Statistical Outliers Flagged,296
