@@ -1,0 +1,14 @@
+Metric,Value
+System 15-min rows loaded,140256
+System hourly rows loaded,35064
+System daily rows loaded,1461
+Consumer daily rows loaded,540570
+Consumers,370
+Consumers never active,0
+Consumers that stopped before the end,2
+Consumers starting after 2011-01-01,212
+Clock-change readings repaired,6579
+IQR outliers that were clock-change hours,0
+Total energy 2011-2014 (GWh),6856.96
+Average hourly system load (kWh),195555.42
+Run time (seconds),14.9

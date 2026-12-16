@@ -1,0 +1,39 @@
+{
+  "target": "hourly system load (kWh)",
+  "horizon": "day-ahead (all features lagged >= 24 h)",
+  "features": [
+    "hour",
+    "day_of_week",
+    "month",
+    "day_of_year",
+    "week_of_year",
+    "is_weekend",
+    "is_holiday",
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos",
+    "lag_24h",
+    "lag_48h",
+    "lag_168h",
+    "lag_336h",
+    "rolling_mean_24h",
+    "rolling_std_24h",
+    "rolling_mean_168h",
+    "same_hour_mean_4w",
+    "active_consumers_lag_24h"
+  ],
+  "trained_on": "2012-01-01 to 2014-12-31 23:00",
+  "n_estimators": 216,
+  "params": {
+    "learning_rate": 0.03,
+    "max_depth": 6,
+    "min_child_weight": 5,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "objective": "reg:squarederror",
+    "random_state": 42,
+    "n_jobs": -1
+  }
+}

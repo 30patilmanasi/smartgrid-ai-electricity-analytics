@@ -1,0 +1,5 @@
+model,model_key,MAE,RMSE,MAPE_%,R2,MAE_improvement_vs_best_baseline_%
+Naive (same hour yesterday),naive_24h,9227.8177,17084.3373,4.6962,0.9341,0.0
+Seasonal naive (same hour last week),seasonal_naive_168h,12631.5686,20820.9335,5.9164,0.9022,-36.89
+Ridge regression,ridge,8530.8744,14498.889,4.282,0.9526,7.55
+XGBoost,xgboost,6867.0901,10324.5939,3.2597,0.9759,25.58

@@ -1,0 +1,13 @@
+Metric,Value
+System hours checked (walk-forward backtest),21578
+Backtest forecast MAPE (%),3.48
+System anomalous hours,731
+  critical (|z| > 5),277
+  of which on or next to a public holiday,211
+  of which unexplained,520
+Consumer-days flagged,5400
+  spikes,3607
+  drops,1572
+"  zero days (active meter, no consumption)",221
+Consumers with at least one flagged day,250
+"Unusual consumers (Isolation Forest, top 5%)",19
